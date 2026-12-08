@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 
 export default function Navbar() {
   const pathname = usePathname();
+  const showBlogsNavigation = false;
   const link = (href: string, className: string) =>
     href === pathname
       ? { href, className: `${className} w--current`, "aria-current": "page" as const }
@@ -60,9 +61,11 @@ export default function Navbar() {
                   <li className="list-item-4">
                     <a {...link("/reacademy", "nav-link-15")}>Academy</a>
                   </li>
-                  <li className="list-item-4">
-                    <a {...link("/coming-soon", "nav-link-15")}>Blogs</a>
-                  </li>
+                  {showBlogsNavigation && (
+                    <li className="list-item-4">
+                      <a {...link("/coming-soon", "nav-link-15")}>Blogs</a>
+                    </li>
+                  )}
                 </ul>
               </nav>
               <a {...link("/contact-reveriext", "link-block-27 w-inline-block")}>
@@ -120,7 +123,11 @@ export default function Navbar() {
               <a {...link("/restratergy", "nav-link-14 w-nav-link")}>Strategy</a>
               <a {...link("/relabs", "nav-link-14 w-nav-link")}>Labs</a>
               <a {...link("/reacademy", "nav-link-14 w-nav-link")}>Academy</a>
-              <a {...link("/coming-soon", "nav-link-14 w-nav-link")}>Blogs</a>
+              {showBlogsNavigation && (
+                <a {...link("/coming-soon", "nav-link-14 w-nav-link")}>
+                  Blogs
+                </a>
+              )}
             </div>
             <a {...link("/contact-reveriext", "link-block-25 w-inline-block")}>
               <div className="div-block-79-mobile">

@@ -841,14 +841,8 @@ export default function init() {
       const loadingImage = heroSection.querySelector(".loading-image");
       const heroText = [heroTitle, divBlock144].filter(Boolean);
       const stillHero = [loadingImage, ...heroText].filter(Boolean);
-
-      // On a slow connection home.css has already revealed the still hero by now.
-      const alreadyRevealed = getComputedStyle(heroTitle).visibility === "visible";
-
-      // From here on this script, not the CSS timer, decides what is visible.
-      stillHero.forEach((element) => {
-        element.style.animation = "none";
-      });
+      const alreadyRevealed =
+        getComputedStyle(heroTitle).visibility === "visible";
 
       // CRITICAL FOR IOS: Set attributes BEFORE trying to play
       [introVideo, scrollVideo].forEach((video) => {
@@ -863,6 +857,13 @@ export default function init() {
       gsap.set(rippleCanvas, { opacity: 0 });
 
       let mode = "waiting"; // then "intro" or "still"
+      let scrollVideoLoadRequested = false;
+
+      function loadScrollVideo() {
+        if (scrollVideoLoadRequested) return;
+        scrollVideoLoadRequested = true;
+        loadVideo(scrollVideo);
+      }
 
       function startRipple() {
         rippleSystem.start();
@@ -889,13 +890,15 @@ export default function init() {
         mode = "still";
         introVideo.pause();
         introVideo.removeAttribute("src");
-        introVideo.querySelectorAll("source").forEach((source) => source.remove());
+        introVideo
+          .querySelectorAll("source")
+          .forEach((source) => source.remove());
         introVideo.load(); // Stops the download.
         gsap.set(stillHero, { opacity: 1, visibility: "visible" });
 
         if (reducedMotion) return;
         onLoad(() => {
-          loadVideo(scrollVideo);
+          loadScrollVideo();
           initScroll();
           swapInScrollVideo(() => {
             gsap.set(loadingImage, { opacity: 0, visibility: "hidden" });
@@ -905,19 +908,24 @@ export default function init() {
       }
 
       function revealText(delay) {
-        gsap.to(heroText, { opacity: 1, visibility: "visible", duration: 0.6, delay, ease: "power2.out" });
+        gsap.to(heroText, {
+          opacity: 1,
+          visibility: "visible",
+          duration: 0.6,
+          delay,
+          ease: "power2.out",
+        });
       }
 
       function playIntro() {
+        loadVideo(introVideo);
         introVideo
           .play()
           .then(() => {
             if (mode !== "waiting") return;
             mode = "intro";
             gsap.set(introVideo, { opacity: 1 });
-            loadVideo(scrollVideo);
-
-            // The intro lasts 2.6 seconds. If it stalls, do not keep the text waiting.
+            loadScrollVideo();
             setTimeout(() => {
               if (!videoFinished) revealText(0);
             }, 4500);
@@ -927,7 +935,11 @@ export default function init() {
 
       let videoFinished = false;
       introVideo.addEventListener("timeupdate", () => {
-        if (mode === "intro" && !videoFinished && introVideo.currentTime > introVideo.duration - 0.1) {
+        if (
+          mode === "intro" &&
+          !videoFinished &&
+          introVideo.currentTime > introVideo.duration - 0.1
+        ) {
           videoFinished = true;
           startRipple();
           // The last intro frame stays up until the scroll video is ready.
@@ -941,7 +953,6 @@ export default function init() {
         showStillHero();
       } else {
         playIntro();
-        // Grace period for the intro: 3 seconds after navigation, but at least 1 second.
         setTimeout(showStillHero, Math.max(1000, 3000 - performance.now()));
       }
 
@@ -975,7 +986,9 @@ export default function init() {
         if (scrollVideo.readyState >= 2) {
           setupScroll();
         } else {
-          scrollVideo.addEventListener("loadeddata", setupScroll, { once: true });
+          scrollVideo.addEventListener("loadeddata", setupScroll, {
+            once: true,
+          });
           scrollVideo.addEventListener("canplay", setupScroll, { once: true });
         }
       }
@@ -1018,7 +1031,11 @@ export default function init() {
 
             targetTime = duration * self.progress;
 
-            if (self.direction === -1 && self.progress < 0.15 && !rippleBackTriggered) {
+            if (
+              self.direction === -1 &&
+              self.progress < 0.15 &&
+              !rippleBackTriggered
+            ) {
               rippleSystem.trigger();
               rippleBackTriggered = true;
             }

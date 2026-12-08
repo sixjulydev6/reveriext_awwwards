@@ -50,6 +50,10 @@ export const pages = {
     webflowPageId: "69c51320b99defb29fb2e8df",
     scripts: [...shared, "/js/webflow.schunk.a50404fa231bbdb3.js", "/js/webflow.621ed23d.4d9a76519ce86869.js"],
   },
+  privacy: {
+    webflowPageId: "69c51320b99defb29fb2e8df",
+    scripts: [...shared, "/js/webflow.schunk.a50404fa231bbdb3.js", "/js/webflow.621ed23d.4d9a76519ce86869.js"],
+  },
 };
 
 export type PageKey = keyof typeof pages;

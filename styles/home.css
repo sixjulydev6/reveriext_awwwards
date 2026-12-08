@@ -730,18 +730,17 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 7px 9px;
+  padding: 9px 16px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  background: rgba(0, 0, 0, 0.28);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  color: rgba(255, 255, 255, 0.82);
+  border: 1px solid #e5e5e5;
+  background: #f5f5f5;
+  color: #000;
   font-family: "Geist Mono", monospace;
   font-weight: 500;
-  font-size: 0.65rem;
+  font-size: 14px;
   letter-spacing: 0.25px;
   cursor: pointer;
+  white-space: nowrap;
   opacity: 0;
   visibility: hidden;
   transition:
@@ -752,8 +751,8 @@ body {
 
 .rx-skip-purpose:hover {
   opacity: 0.95;
-  background: rgba(0, 0, 0, 0.38);
-  border-color: rgba(255, 255, 255, 0.16);
+  background: #e8e8e8;
+  border-color: #d6d6d6;
 }
 
 /* Tablet styles */
@@ -923,9 +922,10 @@ body {
   }
 
   .rx-skip-purpose {
-    bottom: 12px;
-    padding: 6px 8px;
-    font-size: 0.6rem;
+    bottom: calc(64px + env(safe-area-inset-bottom));
+    padding: 9px 16px;
+    font-size: 14px;
+    max-width: calc(100vw - 32px);
   }
 }
 

@@ -95,11 +95,6 @@ export default function Footer() {
               </a>
               <a href="/coming-soon" className="link-block-33 w-inline-block">
                 <div data-as="h4" className="heading-174">
-                  Blog
-                </div>
-              </a>
-              <a href="/coming-soon" className="link-block-33 w-inline-block">
-                <div data-as="h4" className="heading-174">
                   News
                 </div>
               </a>

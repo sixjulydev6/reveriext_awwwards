@@ -63,7 +63,7 @@ export default function HeroSection() {
             />
             <div className="w-embed">
               <div className="hero-video-wrapper">
-                <video className="intro-video" muted playsInline preload="auto">
+                <video className="intro-video" muted playsInline preload="none">
                   <source src="/videos/hero_video_cropped.mp4" type="video/mp4" />
                 </video>{" "}
                 <video className="scroll-video" muted playsInline preload="none">

@@ -1,0 +1,7 @@
+body:has(.privacy-policy-section) {
+  min-height: 100vh;
+}
+
+.privacy-policy-section {
+  flex: 1;
+}
