@@ -1,0 +1,152 @@
+/* body */
+body {
+  background-color: var(--black-new);
+  flex-flow: column;
+}
+
+@media (min-width: 992px) {
+  html.w-mod-js:not(.w-mod-ix) [data-w-id="eddb609d-ee79-0ced-c979-abbc2c876724"] {
+    display: none;
+  }
+  html.w-mod-js:not(.w-mod-ix) [data-w-id="eddb609d-ee79-0ced-c979-abbc2c87671b"] {
+    display: none;
+  }
+  html.w-mod-js:not(.w-mod-ix) [data-w-id="eddb609d-ee79-0ced-c979-abbc2c876712"] {
+    display: none;
+  }
+  html.w-mod-js:not(.w-mod-ix) [data-w-id="eddb609d-ee79-0ced-c979-abbc2c87672d"] {
+    display: none;
+  }
+  html.w-mod-js:not(.w-mod-ix) [data-w-id="2a3f7f1d-ec65-18d0-7bf8-7aedda94f631"] {
+    opacity: 0;
+  }
+}
+@media (max-width: 991px) and (min-width: 768px) {
+  html.w-mod-js:not(.w-mod-ix) [data-w-id="eddb609d-ee79-0ced-c979-abbc2c876724"] {
+    display: none;
+  }
+  html.w-mod-js:not(.w-mod-ix) [data-w-id="eddb609d-ee79-0ced-c979-abbc2c87671b"] {
+    display: none;
+  }
+  html.w-mod-js:not(.w-mod-ix) [data-w-id="eddb609d-ee79-0ced-c979-abbc2c876712"] {
+    display: none;
+  }
+  html.w-mod-js:not(.w-mod-ix) [data-w-id="eddb609d-ee79-0ced-c979-abbc2c87672d"] {
+    display: none;
+  }
+}
+
+/* Text Gradient CSS */
+.relabs {
+  color: #f7fe86;
+  background-image: linear-gradient(135deg, #f7fe86, #ff6b2c 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.loop-block {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+@media (max-width: 481px) {
+  .slide-nav .w-slider-dot {
+    background-color: #595454;
+    width: 8px;
+    height: 8px;
+  }
+
+  .nav-link-14.w--current {
+    color: #ffffff !important;
+  }
+
+  .w-slider-dot.w-active {
+    background: #f7fe86;
+    background: linear-gradient(
+      150deg,
+      rgba(247, 254, 134, 1) 0%,
+      rgba(244, 158, 45, 1) 50%,
+      rgba(255, 107, 44, 1) 100%
+    );
+    width: 30px;
+    border-radius: 20px !important;
+    height: 8px;
+  }
+
+  .slide-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.video-wrap {
+  width: 100%;
+  height: 700px;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.video-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+}
+
+.video-wrap video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.video-2 {
+  display: none;
+}
+
+video::-webkit-media-controls,
+video::-webkit-media-controls-panel,
+video::-webkit-media-controls-play-button,
+video::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
+
+/* 🔹 Mobile */
+@media (max-width: 481px) {
+  .video-wrap {
+    height: 360px;
+  }
+
+  .video-wrap video {
+    object-fit: contain;
+    background: black;
+  }
+
+  .video-fallback {
+    object-fit: contain;
+    background: black;
+  }
+}
+
+/* The 800px wide ring video widened the page on phones and pushed the menu button off-screen. */
+@media (max-width: 991px) {
+  .purpose-section {
+    overflow-x: clip;
+  }
+}

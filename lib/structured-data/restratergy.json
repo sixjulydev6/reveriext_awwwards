@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "reStratergy",
+  "url": "/restratergy",
+  "description": "Your Strategic Partner in the Age of Intelligent Systems. Translating vision into architecture. Turning complexity into confidence. We partner with teams navigating AI and modern technology.",
+  "inLanguage": "en",
+  "about": {
+    "@type": "Service",
+    "name": "reStratergy",
+    "description": "Strategic consulting services for AI adoption, technology architecture, and digital transformation",
+    "provider": {
+      "@type": "Organization",
+      "name": "Reveriext"
+    },
+    "serviceType": "Technology Strategy Consulting",
+    "areaServed": "Worldwide",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Strategic Engagement Packages",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "Ignite - The Foundation Plan",
+          "description": "For startups, founders, or teams seeking clarity before execution - refining product vision, exploring AI feasibility, defining architecture, and preparing for investors or technical leadership.",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Ignite Package",
+            "serviceType": "Foundation Strategy"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Accelerate - The Growth Plan",
+          "description": "For teams ready to execute with clear frameworks, architectural guidance, and hands-on enablement - scaling teams, modernizing systems, implementing AI workflows, and building v2.0 with rigor.",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Accelerate Package",
+            "serviceType": "Growth Strategy"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Elevate - The Partner Plan",
+          "description": "For organizations ready to scale or go live, seeking long-term architectural partnership and AI-driven oversight from market launch to enterprise-scale AI adoption.",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Elevate Package",
+            "serviceType": "Partnership Strategy"
+          }
+        }
+      ]
+    }
+  },
+  "mainEntity": {
+    "@type": "ProfessionalService",
+    "name": "reStratergy",
+    "description": "Strategic partner in the Age of Intelligent Systems translating vision into architecture and complexity into confidence",
+    "serviceType": [
+      "Product & Business Strategy",
+      "Technology Blueprinting & AI Strategy",
+      "Workflow & Experience Modernization",
+      "Innovation Insights & Partner Navigation",
+      "Execution Enablement"
+    ],
+    "audience": [
+      {
+        "@type": "Audience",
+        "name": "Transforming at Scale",
+        "description": "Organizations modernizing systems, adopting cloud and AI, or redesigning customer experiences across enterprises, government agencies, and institutions"
+      },
+      {
+        "@type": "Audience",
+        "name": "Making Critical Decisions",
+        "description": "Teams evaluating architecture options, choosing technology stacks, planning capabilities where wrong decisions cost time, money, and momentum"
+      },
+      {
+        "@type": "Audience",
+        "name": "Architecting Intelligence",
+        "description": "Building where AI meets operations, designing workflows that enhance human capability, automate intelligently, and deliver measurable outcomes"
+      },
+      {
+        "@type": "Audience",
+        "name": "Executing Complex Visions",
+        "description": "Bringing ambitious products to life, scaling technical teams, or building v2.0 with clarity on architecture, roadmap, and execution strategy"
+      }
+    ]
+  }
+}

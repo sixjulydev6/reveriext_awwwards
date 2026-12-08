@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "About Reveriext",
+  "url": "/about-us",
+  "inLanguage": "en",
+  "description": "AI-first company building intelligent systems. We help founders and CXOs move from bold AI ideas to running systems across strategy, products, and people.",
+  "about": {
+    "@type": "Organization",
+    "name": "Reveriext",
+    "description": "AI-first company building intelligent systems that help founders and CXOs move from bold AI ideas to running systems across strategy, products, and people.",
+    "url": "/about-us",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "images/logo_new.svg"
+    },
+    "founder": [
+      {
+        "@type": "Person",
+        "name": "Manish",
+        "jobTitle": "Founder & CEO",
+        "description": "Technology leader and founder with 15+ years of experience architecting secure, multi-cloud platforms and leading high-performance engineering teams across enterprises and public sector organizations."
+      },
+      {
+        "@type": "Person",
+        "name": "Ankita Sinha",
+        "jobTitle": "Co-founder & Chief People Officer",
+        "description": "People and culture leader with 15+ years of experience building and scaling HR and operations for global organizations, from early-stage teams to 1,500+ employees across multiple regions."
+      }
+    ],
+    "employee": [
+      {
+        "@type": "Person",
+        "name": "Swapnil",
+        "jobTitle": "Founding Engineer"
+      },
+      {
+        "@type": "Person",
+        "name": "Loizing",
+        "jobTitle": "Founding Designer"
+      },
+      {
+        "@type": "Person",
+        "name": "Loizing Singha",
+        "jobTitle": "Designer"
+      },
+      {
+        "@type": "Person",
+        "name": "Tanishq Sethi",
+        "jobTitle": "Software Engineer"
+      }
+    ],
+    "address": [
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Delaware",
+        "addressCountry": "US"
+      },
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Hyderabad",
+        "addressCountry": "IN"
+      }
+    ],
+    "sameAs": [
+      "https://twitter.com/reveriext",
+      "https://linkedin.com/company/reveriext",
+      "https://instagram.com/reveriext"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+/* body */
+body {
+  flex-flow: column;
+  display: block;
+}

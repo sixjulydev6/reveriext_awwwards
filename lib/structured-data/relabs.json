@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "/relabs",
+  "url": "/relabs",
+  "name": "reLabs",
+  "description": "Your launchpad in the Software 3.0 era. We transform ideas into AI-native products through rapid prototyping, venture building, and innovation frameworks.",
+  "inLanguage": "en",
+  "about": {
+    "@type": "Organization",
+    "@id": "https://schema.org/Organization/reLabs",
+    "name": "reLabs",
+    "description": "Your Launchpad in the Software 3.0 Era. Translating ideas into products. We support builders and teams as they move from the first prototype to real‑world impact.",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Reveriext"
+    },
+    "serviceType": [
+      "Product Creation & AI‑Native Engineering",
+      "Internal Incubation & Venture Building",
+      "Research, Exploration & Framework Development",
+      "Collaboration & Cross‑Division Enablement"
+    ],
+    "audience": [
+      {
+        "@type": "Audience",
+        "audienceType": "Founder & Early Teams",
+        "description": "Teams with a clear insight who need a partner to rapidly prototype and move from idea to first product."
+      },
+      {
+        "@type": "Audience",
+        "audienceType": "Product & Innovation Leaders",
+        "description": "Leaders driving new initiatives who need a structured way to run experiments, test AI-native ideas, and show results before scaling."
+      },
+      {
+        "@type": "Audience",
+        "audienceType": "Independent Builders",
+        "description": "Designers, developers, and operators with product ideas but limited time, support, or infrastructure to explore them rigorously."
+      },
+      {
+        "@type": "Audience",
+        "audienceType": "New Ventures",
+        "description": "Organizations exploring new products or innovation bets that need an experienced lab to design, build, and evolve scalable intelligent products."
+      }
+    ],
+    "knowsAbout": [
+      "AI-native products",
+      "Rapid prototyping",
+      "Venture building",
+      "Software 3.0",
+      "Innovation frameworks",
+      "Human–AI co-creation workflows",
+      "Full‑stack engineering for intelligent systems"
+    ]
+  },
+  "mainEntity": {
+    "@type": "Service",
+    "name": "reLabs Innovation Services",
+    "provider": {
+      "@type": "Organization",
+      "name": "reLabs"
+    },
+    "serviceOutput": ["AI-native products", "MVPs and prototypes", "Software 3.0 frameworks", "Proof-of-concepts"],
+    "areaServed": ["Personal finance", "Wellness", "Creativity", "Productivity", "Automation"]
+  }
+}

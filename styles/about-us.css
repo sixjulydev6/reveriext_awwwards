@@ -1,0 +1,128 @@
+/* body */
+body {
+  background-color: var(--black-new);
+  flex-flow: column;
+}
+
+@media (max-width: 767px) and (min-width: 480px) {
+  html.w-mod-js:not(.w-mod-ix) [data-w-id="76bbc472-9f91-e740-f936-7897b2e4dc66"] {
+    height: 400px;
+  }
+}
+@media (max-width: 479px) {
+  html.w-mod-js:not(.w-mod-ix) [data-w-id="76bbc472-9f91-e740-f936-7897b2e4dc66"] {
+    height: 400px;
+  }
+}
+
+/* Text Gradient CSS */
+.reveriext-text {
+  color: #f7fe86;
+  background-image: linear-gradient(135deg, #f7fe86, #a4fbd0 50%, #b7eaff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline;
+}
+
+.creators-gradient {
+  color: #9f50ff;
+  background-image: linear-gradient(225deg, #9f50ff, #f7fe86 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.stragtegist-gradient {
+  color: #f7fe86;
+  background-image: linear-gradient(180deg, #f7fe86, #0084ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.founders-gradient {
+  color: #f7fe86;
+  background-image: linear-gradient(180deg, #f7fe86, #ff6b2c 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+@media (min-width: 991px) {
+  .team_block {
+    position: relative;
+    perspective: 1000px;
+  }
+
+  .front-inner,
+  .back-inner,
+  .front-inner-2,
+  .back-inner-2 {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+  }
+
+  /* DEFAULT */
+  .front-inner,
+  .front-inner-2 {
+    transform: rotateY(0deg);
+    opacity: 1;
+    z-index: 2;
+    transition: opacity 0.4s ease;
+  }
+
+  .back-inner,
+  .back-inner-2 {
+    transform: rotateY(180deg);
+    opacity: 0;
+    z-index: 1;
+    transition: opacity 0.4s ease;
+  }
+
+  /* FIRST TAP → FLIP */
+  .team_block.is-flipped .front-inner,
+  .team_block.is-flipped .front-inner-2 {
+    transform: rotateY(-180deg);
+    opacity: 0;
+    transition:
+      transform 0.7s ease,
+      opacity 0.3s ease;
+  }
+
+  .team_block.is-flipped .back-inner,
+  .team_block.is-flipped .back-inner-2 {
+    transform: rotateY(0deg);
+    opacity: 1;
+    z-index: 2;
+    transition:
+      transform 0.7s ease,
+      opacity 0.3s ease;
+  }
+
+  /* SECOND TAP → FADE ONLY (NO TRANSFORM CHANGE) */
+  .team_block.is-opened .front-inner,
+  .team_block.is-opened .front-inner-2 {
+    opacity: 1;
+    transform: rotateY(0deg);
+    transition: opacity 0.4s ease;
+  }
+
+  .team_block.is-opened .back-inner,
+  .team_block.is-opened .back-inner-2 {
+    opacity: 0;
+    transform: rotateY(180deg);
+    transition: opacity 0.4s ease;
+  }
+}
+
+@media (max-width: 991px) {
+  .nav-link-14.w--current {
+    color: #ffffff !important;
+  }
+}

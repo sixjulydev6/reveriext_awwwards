@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact Us",
+  "url": "/contact-reveriext",
+  "inLanguage": "en",
+  "description": "Contact Reveriext for questions, ideas, or opportunities. We'll help point you in the right direction.",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "Reveriext",
+    "email": "hello@reveriext.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "images/logo_new.svg"
+    },
+    "location": [
+      {
+        "@type": "Place",
+        "name": "India Office",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hitec City",
+          "addressLocality": "Hyderabad",
+          "addressRegion": "TS",
+          "postalCode": "500081",
+          "addressCountry": "IN"
+        }
+      },
+      {
+        "@type": "Place",
+        "name": "USA Office",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dover",
+          "addressRegion": "DE",
+          "postalCode": "19901",
+          "addressCountry": "US"
+        }
+      }
+    ],
+    "sameAs": [
+      "https://twitter.com/reveriext",
+      "https://linkedin.com/company/reveriext",
+      "https://instagram.com/reveriext"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+/* body */
+body {
+  background-color: var(--black-new);
+  flex-flow: column;
+}

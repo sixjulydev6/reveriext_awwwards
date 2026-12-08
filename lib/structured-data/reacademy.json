@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "reAcademy",
+  "url": "/reacademy",
+  "description": "Your trusted space to think, learn, and build with AI. Translating AI noise into practical insight. Turning curiosity into real capability.",
+  "inLanguage": "en",
+  "about": {
+    "@type": "EducationalOrganization",
+    "name": "reAcademy",
+    "description": "A trusted space for developers, students, creators, operators, and leaders to learn and build with AI. Supporting builders and learners as they move from first exposure to real-world application.",
+    "url": "/reacademy",
+    "audience": [
+      {
+        "@type": "Audience",
+        "audienceType": "Developers and Engineers",
+        "description": "Builders who want to go beyond tutorials and learn how to architect AI-native systems, ship intelligent features, and work confidently with modern stacks."
+      },
+      {
+        "@type": "Audience",
+        "audienceType": "Emerging Builders",
+        "description": "Learners preparing for the next decade of work who want guided pathways, real projects, and exposure to how modern software is actually built."
+      },
+      {
+        "@type": "Audience",
+        "audienceType": "Founders and Product Leaders",
+        "description": "Decision makers who need to understand what to build, which technologies matter, and how AI meaningfully fits into their products and operations."
+      },
+      {
+        "@type": "Audience",
+        "audienceType": "Technical Leaders",
+        "description": "Leaders responsible for roadmaps, architecture, and AI adoption who need frameworks to evaluate bets, reduce uncertainty, and align teams clearly."
+      }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "reAcademy Programs",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Course",
+            "name": "Public Knowledge Platform",
+            "description": "High-quality blogs, essays, and white-papers that explain where technology is going and why. Deep-dive research, experiments, and playbooks that document real implementation.",
+            "courseMode": "online",
+            "isAccessibleForFree": true
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Course",
+            "name": "Members-Only Growth Ecosystem",
+            "description": "Structured learning pathways across AI, product, design, engineering, and creative disciplines. Cohort-style or self-paced programs with checkpoints and reflection prompts.",
+            "courseMode": "online",
+            "isAccessibleForFree": false
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Event",
+            "name": "Events, Communities, and Collaborations",
+            "description": "Hackathons, code challenges, and build weekends. AI and developer meetups, founder and student showcases. Roundtables, panels, and micro-conferences with practitioners."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Research, Experiments, and Labs",
+            "description": "Knowledge grounded in real products, prototypes, and experiments. Case studies, methodologies, and working examples that show how it actually works."
+          }
+        }
+      ]
+    }
+  }
+}

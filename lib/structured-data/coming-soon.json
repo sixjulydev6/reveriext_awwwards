@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Coming Soon",
+  "description": "Stay tuned for exciting updates from Reveriext. New content and features are on the way.",
+  "url": "/coming-soon",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Reveriext",
+    "url": "/"
+  },
+  "about": {
+    "@type": "Organization",
+    "name": "Reveriext",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "images/logo_new.svg"
+    },
+    "sameAs": [
+      "https://twitter.com/reveriext",
+      "https://linkedin.com/company/reveriext",
+      "https://instagram.com/reveriext"
+    ]
+  }
+}

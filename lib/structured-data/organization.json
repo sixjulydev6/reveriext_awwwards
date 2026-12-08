@@ -1,0 +1,38 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Reveriext",
+    "url": "/",
+    "logo": "/images/logo_new.svg",
+    "email": "hello@reveriext.com",
+    "description": "Reveriext unites human creativity and intelligent systems to help modern teams design, build, and scale the future of technology.",
+    "address": [
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Hyderabad",
+        "postalCode": "500081",
+        "addressCountry": "IN"
+      },
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Dover",
+        "addressRegion": "DE",
+        "postalCode": "19901",
+        "addressCountry": "US"
+      }
+    ],
+    "sameAs": [
+      "https://x.com/reveriext_inc",
+      "https://www.linkedin.com/company/reveriext/",
+      "https://www.instagram.com/reveriext_inc/"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Reveriext",
+    "url": "/",
+    "inLanguage": "en"
+  }
+]

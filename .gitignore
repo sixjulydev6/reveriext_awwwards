@@ -1,0 +1,15 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.env*
+.DS_Store
+.vercel
+
+# Local review files
+.jury
+Reveriext-Improvement-Report.pdf
+
+# Unused font files that should not be redistributed
+public/fonts/SeasonMix-TRIAL-Regular.ttf
+public/images/aspekta-2.000.zip

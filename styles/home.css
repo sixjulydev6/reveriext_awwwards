@@ -1,0 +1,1200 @@
+/* body */
+body {
+  background-color: #000;
+  flex-flow: column;
+}
+
+@media not all and (max-width: 479px) and (min-width: 0px) {
+  @media not all and (max-width: 767px) and (min-width: 480px) {
+    @media not all and (max-width: 991px) and (min-width: 768px) {
+      html.w-mod-js:not(.w-mod-ix3) :is(.div-block-209) {
+        visibility: hidden !important;
+      }
+    }
+  }
+}
+
+.gradient-1 {
+  color: #f7fe86;
+  background-image: linear-gradient(135deg, #f7fe86, #a4fbd0 50%, #b7eaff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline; /* important */
+}
+
+.gradient {
+  color: #f7fe86;
+  background-image: linear-gradient(135deg, #f7fe86, #a4fbd0 50%, #b7eaff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline; /* important */
+  line-height: 1.1;
+}
+
+@media (max-width: 481px) {
+  .gradient {
+    height: 55px;
+  }
+
+  .gradient-1 {
+    height: 55px;
+  }
+}
+
+.text {
+  color: #e6e6e6;
+  font-size: 24px;
+  letter-spacing: 0.04em;
+  text-align: center;
+  max-width: 900px;
+  line-height: 1.6;
+  position: relative;
+  z-index: 10;
+}
+
+.word {
+  display: inline-block;
+  position: relative;
+  will-change: transform;
+  white-space: nowrap; /* Keeps letters together */
+}
+
+.word-2,
+.word-3,
+.word-4 {
+  display: inline;
+  position: relative;
+}
+
+#reverie,
+#next {
+  display: inline-block; /* Allows them to sit side-by-side */
+  vertical-align: middle;
+  will-change: transform;
+  /* margin: 0 10px;  <-- Optional: Add standard spacing if needed */
+}
+.char {
+  display: inline-block;
+  min-width: 0.3em;
+}
+
+/* Class for the split letters inside 'next' */
+.next-char {
+  display: inline-block;
+  min-width: 0.3em;
+}
+
+/* ----------------------------------
+   HERO VIDEO LAYER WRAPPER
+---------------------------------- */
+.hero-video-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ----------------------------------
+   HERO VIDEOS (1st + 2nd)
+---------------------------------- */
+.intro-video,
+.scroll-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  will-change: transform, opacity;
+}
+
+/* First video on top initially */
+.intro-video {
+  z-index: 5;
+  opacity: 0; /* shown via JS; its first frame is black */
+}
+
+/* Second video (scroll based) */
+.scroll-video {
+  z-index: 4;
+  opacity: 0; /* shown via JS */
+}
+
+/* ----------------------------------
+   HERO TITLE
+---------------------------------- */
+
+@media (max-width: 481px) {
+  .hero-video-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-items: end !important;
+    align-items: end !important;
+  }
+  .intro-video,
+  .scroll-video {
+    top: 27%;
+    width: 100%;
+    height: 45%;
+  }
+}
+
+/* ----------------------------------
+   FIXED THIRD VIDEO (BACKGROUND)
+---------------------------------- */
+
+.fixed-bg-video {
+  position: fixed;
+  top: -38%;
+  width: 100vw;
+  height: 100vh;
+  z-index: 7; /* BELOW hero, ABOVE page */
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.fixed-bg-video.active {
+  opacity: 1;
+}
+
+/* Third video element */
+.bg-loop-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Parent hover triggers child underline */
+.div-block-149 .heading-166 {
+  position: relative;
+  display: inline-block;
+}
+
+/* Hidden line */
+.div-block-149 .heading-166::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px; /* space below text */
+  width: 0%;
+  height: 1px;
+  background-color: #ffffff; /* same as text color */
+  transition: width 0.3s ease;
+}
+
+/* Show line on parent hover */
+.div-block-149:hover .heading-166::after {
+  width: 100%;
+}
+
+#rippleCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 9;
+  transition: opacity 0.6s ease;
+}
+
+/* Import Aspekta font from local files */
+@font-face {
+  font-family: "Aspekta";
+  src: url("/fonts/re-headline-aspekta.woff") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Aspekta";
+  src: url("/fonts/re-headline-aspekta.woff") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+/* Scoped styles for purpose animation - prefixed with 'rx-' to avoid Webflow conflicts */
+.rx-animation-container {
+  /* Base height for standard screens */
+  height: 450vh;
+  position: relative;
+  background-color: #000;
+  color: #fff;
+}
+
+/* Fix for large screens - use larger height to ensure animation completes
+     before content below becomes visible. The issue is that at larger viewports,
+     the effective scroll distance (container - viewport) decreases relative to 
+     the animation timeline. */
+
+/* Large desktop (1921px - 2559px) */
+@media (min-width: 1921px) {
+  .rx-animation-container {
+    height: 500vh;
+  }
+}
+
+/* 2K/QHD screens */
+@media (min-width: 2560px) {
+  .rx-animation-container {
+    height: 550vh;
+  }
+}
+
+/* Tall viewports (height > 900px) need extra scroll room */
+@media (min-height: 901px) and (min-width: 1921px) {
+  .rx-animation-container {
+    height: 550vh;
+  }
+}
+
+/* Very tall viewports (height > 1200px, like 4K) */
+@media (min-height: 1201px) {
+  .rx-animation-container {
+    height: 600vh;
+  }
+}
+
+/* Ultra-wide / 4K+ (2560px+ width AND 1400px+ height) */
+@media (min-width: 2560px) and (min-height: 1400px) {
+  .rx-animation-container {
+    height: 650vh;
+  }
+}
+
+.rx-sticky-wrapper {
+  height: 100vh;
+  width: 100vw !important;
+  max-width: 100vw !important;
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  left: 0 !important;
+  margin: 0 !important;
+  background-color: #000;
+}
+
+.rx-gradient-bg {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #f7fe86, #a4fbd0, #b7eaff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.rx-curtain-top,
+.rx-curtain-bottom {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background: linear-gradient(90deg, #f7fe86, #a4fbd0, #b7eaff);
+  z-index: 100;
+  opacity: 0;
+}
+
+.rx-curtain-top {
+  top: 0;
+}
+
+.rx-curtain-bottom {
+  bottom: 0;
+}
+
+.rx-black-box {
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.rx-content-wrapper {
+  text-align: center;
+  position: relative;
+  z-index: 20;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.rx-text-state {
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  width: 100% !important;
+  opacity: 0;
+  font-size: 2.3rem !important;
+  white-space: nowrap !important;
+  font-family: "Aspekta" !important;
+  font-weight: 500 !important;
+  text-align: center !important;
+  color: #fff !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+/* Initially hidden - will be animated in after simple reverie fades */
+.rx-text-state.rx-state-1 {
+  opacity: 0;
+}
+
+.rx-reverie-fixed {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.rx-re-block {
+  position: relative !important;
+  display: inline-block !important;
+  width: auto !important;
+}
+
+.rx-dream-text {
+  color: #cbcbcb;
+}
+
+.rx-quote-start,
+.rx-quote-end,
+.rx-dream-text,
+.rx-verie-text,
+.rx-re-text {
+  display: inline-block !important;
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  line-height: 1.3 !important;
+  padding: 15px 0 !important;
+  color: #fff !important;
+  margin: 0 !important;
+  vertical-align: middle !important;
+  background-clip: padding-box !important;
+  font-size: inherit !important;
+}
+
+.rx-re-img,
+.rx-re-img-color {
+  position: absolute !important;
+  top: 54% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  width: 0.9em !important;
+  height: auto !important;
+  max-height: 100% !important;
+  max-width: 0.9em !important;
+  display: block !important;
+}
+
+.rx-re-img {
+  opacity: 0;
+}
+
+.rx-re-img-color {
+  opacity: 0;
+  z-index: 2;
+}
+
+.rx-eq-dream {
+  width: auto !important;
+  white-space: nowrap !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  margin-left: 2px !important;
+}
+
+.rx-scatter-words {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: #fff;
+  pointer-events: none;
+  z-index: 30;
+}
+
+/* Scatter words - subtitle size, Geist Mono */
+.rx-scatter-words span {
+  position: absolute;
+  opacity: 0;
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #fff;
+  font-family: "Geist Mono", monospace;
+  letter-spacing: 0.5px;
+}
+
+.rx-word-think {
+  top: 35%;
+  right: 25%;
+}
+
+.rx-word-learn {
+  top: 35%;
+  left: 25%;
+}
+
+.rx-word-create {
+  bottom: 35%;
+  right: 25%;
+}
+
+.rx-word-build {
+  bottom: 35%;
+  left: 25%;
+}
+
+.rx-final-text-sequence {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* "next" title - centered at exact same position as all titles */
+.rx-text-next {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2.5rem;
+  color: #fff;
+  font-weight: 500;
+  font-family: "Aspekta";
+  opacity: 0;
+}
+
+/* Subtitle under "next" - same distance as reverie subtitle */
+.rx-text-pull {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 100vw;
+  font-size: 1.25rem;
+  font-weight: 400;
+  font-family: "Geist Mono", monospace;
+  letter-spacing: 0.5px;
+  opacity: 0;
+  color: #cbcbcb;
+  text-align: center;
+  line-height: 1.3;
+  box-sizing: border-box;
+  padding: 0 20px;
+}
+
+.rx-text-pull em {
+  font-style: italic;
+}
+
+/* Simple "reverie" title - always visible, centered */
+.rx-text-reverie {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2.5rem;
+  color: #fff;
+  font-weight: 500;
+  font-family: "Aspekta", sans-serif;
+  opacity: 1;
+}
+
+/* Subtitle under simple "reverie" - closer to title */
+.rx-text-dream {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 100vw;
+  font-size: 1.25rem;
+  font-weight: 400;
+  font-family: "Geist Mono", monospace;
+  letter-spacing: 0.5px;
+  opacity: 0;
+  color: #cbcbcb;
+  text-align: center;
+  line-height: 1.3;
+  box-sizing: border-box;
+  padding: 0 20px;
+}
+
+.rx-text-dream em {
+  font-style: italic;
+}
+
+/* Equation - centered at exact same position as all titles */
+.rx-text-equation {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2.5rem;
+  color: #fff;
+  font-family: "Aspekta", sans-serif;
+  font-weight: 500;
+  opacity: 0;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.rx-eq-icon {
+  width: 0.9em !important;
+  height: auto !important;
+  vertical-align: middle !important;
+  margin-right: 0.05em !important;
+  display: inline-block !important;
+  max-width: none !important;
+  transform: translateY(0.1em) !important;
+}
+
+.rx-eq-dream,
+.rx-eq-plus,
+.rx-eq-ne,
+.rx-eq-xt {
+  display: inline-block;
+  vertical-align: middle;
+  color: #fff;
+}
+
+.rx-motto-label.rx-philosophy-label {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+}
+
+.rx-motto-section {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  pointer-events: none;
+  z-index: 50;
+}
+
+.rx-motto-section.rx-active {
+  pointer-events: auto;
+}
+
+.rx-motto-section > * {
+  display: block;
+  width: auto;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.rx-motto-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 90px;
+  margin-bottom: 30px;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: "Geist Mono", monospace;
+  font-weight: 500;
+}
+
+.rx-motto-label::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background-color: #fff;
+  border-radius: 10%;
+}
+
+.rx-motto-text {
+  font-size: 3rem;
+  font-weight: 500;
+  text-align: center;
+  font-family: "Aspekta";
+  line-height: 52px;
+  max-width: 900px;
+  margin-bottom: 32px;
+  color: #fff;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.rx-motto-text .rx-highlight {
+  color: #f7fe86;
+  background-image: linear-gradient(135deg, #f7fe86, #a4fbd0 50%, #b7eaff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding-right: 5px;
+  display: inline-block;
+  font-weight: 500;
+}
+
+.rx-motto-button {
+  display: inline-flex !important;
+  width: auto !important;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 3px;
+  margin: 10px auto 0;
+  background: linear-gradient(135deg, #a4fbd0, #f7fe86 50%, #b7eaff);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 0.8rem;
+  font-family: "Geist Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.rx-motto-button-text {
+  background-color: #000;
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: #fff;
+}
+
+.rx-motto-button-icon {
+  width: 30px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rx-motto-button-icon img {
+  width: 24px;
+  height: 24px;
+}
+
+.rx-motto-decorative-img {
+  display: block !important;
+  width: auto !important;
+  max-width: 100%;
+  height: 50vh;
+  margin: 40px auto 0;
+  opacity: 0.8;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.rx-mobile-break {
+  display: none;
+}
+
+.rx-skip-purpose {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10000;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: rgba(255, 255, 255, 0.82);
+  font-family: "Geist Mono", monospace;
+  font-weight: 500;
+  font-size: 0.65rem;
+  letter-spacing: 0.25px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 200ms ease,
+    background-color 200ms ease,
+    border-color 200ms ease;
+}
+
+.rx-skip-purpose:hover {
+  opacity: 0.95;
+  background: rgba(0, 0, 0, 0.38);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+/* Tablet styles */
+@media (max-width: 768px) {
+  /* Titles - consistent size */
+  .rx-text-state {
+    font-size: 2rem !important;
+  }
+
+  .rx-text-next {
+    font-size: 2rem !important;
+  }
+
+  .rx-text-equation {
+    font-size: 2rem !important;
+  }
+
+  /* Subtitles - smaller, Geist Mono */
+  /* Subtitles - consistent offset from center */
+  .rx-text-pull,
+  .rx-text-dream {
+    font-size: 1.1rem !important;
+    top: 55% !important;
+  }
+
+  /* Titles - all centered at 50% */
+  .rx-text-reverie {
+    font-size: 2rem !important;
+  }
+
+  .rx-scatter-words span {
+    font-size: 1.1rem !important;
+  }
+
+  .rx-eq-icon {
+    width: 0.9em !important;
+  }
+
+  .rx-motto-text {
+    font-size: 2.5rem;
+    max-width: 700px;
+  }
+
+  .rx-motto-label {
+    font-size: 0.7rem;
+  }
+}
+
+/* Mobile styles */
+@media (max-width: 481px) {
+  /* Titles - consistent size */
+  .rx-text-state {
+    font-size: 1.5rem !important;
+  }
+
+  /* Titles - all centered at 50% */
+  .rx-text-next,
+  .rx-text-reverie {
+    font-size: 1.5rem !important;
+  }
+
+  .rx-text-equation {
+    font-size: 1.5rem !important;
+  }
+
+  /* Subtitles - consistent offset from center */
+  .rx-text-pull,
+  .rx-text-dream {
+    font-size: 0.9rem !important;
+    text-align: center !important;
+    top: 55% !important;
+    padding: 0 20px !important;
+  }
+
+  .rx-scatter-words span {
+    font-size: 1rem !important;
+  }
+
+  .rx-word-think {
+    left: 7%;
+    top: 36%;
+    right: auto;
+  }
+
+  .rx-word-learn {
+    left: 58%;
+    top: 30%;
+  }
+
+  .rx-word-create {
+    left: 7%;
+    top: 60%;
+    right: auto;
+    bottom: auto;
+  }
+
+  .rx-word-build {
+    left: 58%;
+    top: 67%;
+    bottom: auto;
+  }
+
+  .rx-eq-dream {
+    height: 28px;
+  }
+
+  .rx-eq-icon {
+    width: 0.9em !important;
+    transform: translateY(0.1em) !important;
+    margin-right: 0.05em !important;
+  }
+
+  .rx-re-img,
+  .rx-re-img-color {
+    width: 0.9em !important;
+    max-width: 0.9em !important;
+    top: 54% !important;
+  }
+
+  .rx-motto-label {
+    font-size: 0.65rem;
+    margin-bottom: 20px;
+  }
+
+  .rx-motto-text {
+    font-size: 1.75rem;
+    line-height: 1.3;
+    width: 90%;
+    max-width: 380px;
+  }
+
+  .rx-motto-text .rx-highlight {
+    display: inline;
+    height: auto;
+    line-height: 1.3;
+  }
+
+  .rx-motto-button {
+    font-size: 0.7rem;
+  }
+
+  .rx-motto-button-text {
+    padding: 6px 14px;
+  }
+
+  .rx-motto-section {
+    padding: 20px 15px;
+    min-height: 100vh;
+  }
+
+  .rx-motto-decorative-img {
+    width: auto !important;
+    max-width: 140%;
+    height: 40vh;
+    margin: 20px auto 0;
+  }
+
+  .rx-mobile-break {
+    display: inline;
+  }
+
+  .rx-quote-start,
+  .rx-quote-end,
+  .rx-verie-text,
+  .rx-re-text {
+    padding: 10px 0;
+  }
+
+  .rx-skip-purpose {
+    bottom: 12px;
+    padding: 6px 8px;
+    font-size: 0.6rem;
+  }
+}
+
+/* Small mobile styles */
+@media (max-width: 480px) {
+  /* Titles - consistent size */
+  .rx-text-state {
+    font-size: 1.3rem !important;
+  }
+
+  /* Titles - all centered at 50% */
+  .rx-text-next,
+  .rx-text-reverie {
+    font-size: 1.4rem !important;
+  }
+
+  .rx-text-equation {
+    font-size: 1.3rem !important;
+  }
+
+  /* Subtitles - consistent offset from center */
+  .rx-text-pull,
+  .rx-text-dream {
+    font-size: 1rem !important;
+    top: 55% !important;
+  }
+
+  .rx-scatter-words span {
+    font-size: 0.8rem !important;
+  }
+
+  .rx-highlight {
+    font-weight: 500;
+  }
+
+  .rx-motto-text {
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+
+  .rx-motto-section {
+    padding: 0 !important;
+  }
+
+  .rx-motto-decorative-img {
+    width: 110% !important;
+    margin-top: 70px;
+  }
+
+  .rx-motto-button {
+    margin-top: 0 !important;
+  }
+}
+
+/* ===============================
+   VIDEO WRAPPER (SAFARI SAFE)
+================================ */
+.loop-video-wrapper {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 16 / 9;
+  max-width: 1340px;
+  margin-inline: auto;
+
+  overflow: hidden;
+  background: #000;
+}
+
+/* ===============================
+   FALLBACK IMAGE
+================================ */
+.video-fallback {
+  position: absolute;
+  left: 12%;
+  top: 8%;
+  width: 75%;
+  height: 75%;
+  object-fit: cover;
+  z-index: 1;
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}
+
+/* ===============================
+   VIDEO
+================================ */
+.loop-video-base {
+  position: absolute;
+  left: 7%;
+  width: 85%;
+  height: 100%;
+  object-fit: contain;
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+video::-webkit-media-controls,
+video::-webkit-media-controls-panel,
+video::-webkit-media-controls-play-button,
+video::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
+/* ===============================
+   MOBILE
+================================ */
+@media (max-width: 481px) {
+  .loop-video-wrapper {
+    height: 22svh;
+    min-height: 140px;
+    width: 100%;
+  }
+}
+
+/* ===============================
+   OLDER SAFARI FALLBACK
+================================ */
+@supports not (height: 1svh) {
+  .loop-video-wrapper {
+    aspect-ratio: 16 / 9;
+    height: auto;
+  }
+}
+
+.globe-video-wrapper {
+  position: relative;
+  width: 58vw;
+  height: 65vh;
+  max-width: 680px;
+  max-height: 680px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #000;
+}
+
+.globe-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+.globe-video {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+video::-webkit-media-controls,
+video::-webkit-media-controls-panel,
+video::-webkit-media-controls-play-button,
+video::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
+
+@media (max-width: 481px) {
+  .globe-video-wrapper {
+    display: none !important;
+  }
+}
+
+.mobile-globe-video-wrap {
+  position: relative;
+  width: 100vw; /* Safari width fix */
+  max-width: 100%;
+
+  aspect-ratio: 16 / 9; /* 🔑 RESPONSIVE LOCK */
+
+  max-height: 35vh; /* Optional clamp */
+  max-height: 35svh;
+
+  overflow: hidden;
+  background: #000;
+}
+
+.mobile-globe-video-loop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Extra safety for very old Safari */
+@supports not (aspect-ratio: 1 / 1) {
+  .mobile-globe-video-wrap::before {
+    content: "";
+    display: block;
+    padding-top: 56.25%; /* 16:9 */
+  }
+}
+
+/* RESPONSIVE WRAPPER */
+.reveal-image-wrapper {
+  position: relative;
+  width: 55vw;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .reveal-image-wrapper {
+    width: 100%;
+    height: 25vh; /* 🔑 REQUIRED */
+  }
+}
+
+/* BACK IMAGE */
+.reveal-image-back {
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/Comp-0-00-00-00-_1.webp");
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+}
+
+/* FRONT IMAGE (MASKED) */
+.reveal-image-front {
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/Comp-0-00-00-00-_1-1.webp");
+  background-size: cover;
+  background-position: center;
+  z-index: 2;
+  pointer-events: none;
+
+  /* FIXED MASK */
+  mask-image: radial-gradient(circle 210px, white 0%, white 40%, transparent 55%);
+  mask-size: 420px 420px;
+  mask-repeat: no-repeat;
+  mask-position: -9999px -9999px;
+
+  -webkit-mask-image: radial-gradient(circle 210px, white 0%, white 40%, transparent 55%);
+  -webkit-mask-size: 420px 420px;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: -9999px -9999px;
+}
+
+/* Hidden at first so the intro video can play. If animations/home.js has not
+   taken over after 2.5 seconds (slow connection), CSS shows the still hero. */
+.hero-title-2,
+.loading-image,
+.div-block-144 {
+  opacity: 0;
+  visibility: hidden;
+  animation: rx-hero-reveal 0.01s 2.5s forwards;
+}
+
+@keyframes rx-hero-reveal {
+  to {
+    opacity: 1;
+    visibility: visible;
+  }
+}
